@@ -13,7 +13,7 @@ Mọi thông tin nằm trong `data.js`: tên, cha mẹ, ngày giờ, địa đi�
   - `photos.band`: ảnh ngang cho dải ảnh biển giữa thiệp.
   - `album`: danh sách ảnh album.
   - Nên nén ảnh còn khoảng 1600px cạnh dài để thiệp tải nhanh.
-- Nhạc: chép file nhạc vào `audio/bg.mp3`. Nhạc phát sau khi khách bấm "Mở thiệp".
+- Nhạc: chép file nhạc vào `music/` rồi sửa `music` trong `data.js`. Nhạc phát sau khi khách bấm "Mở thiệp".
 - Mã QR: tạo ảnh VietQR từ app ngân hàng, lưu vào `img/` và sửa `gift[].qr`.
 - Bản đồ: Google Maps › Chia sẻ › Nhúng bản đồ › copy link trong `src="..."` dán vào `party.mapEmbed`.
 - Màu sắc: sửa các biến ở đầu `style.css` (`--sky`, `--blue`, `--gold`...).

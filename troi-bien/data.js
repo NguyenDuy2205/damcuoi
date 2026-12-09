@@ -23,8 +23,8 @@ window.WEDDING = {
     { time: "11:30", title: "Phần lễ & khai tiệc" },
     { time: "14:00", title: "Kết thúc tiệc" }
   ],
-  photos: { groom: "img/anh-2.jpg", bride: "img/anh-1.jpg", cover: "img/bia-ngang.jpg", coverMobile: "img/bia-doc.jpg", hero: "img/anh-3.jpg", band: "img/anh-4.jpg" },
-  album: ["img/anh-1.jpg", "img/anh-3.jpg", "img/anh-2.jpg", "img/anh-5.jpg", "img/anh-4.jpg", "img/anh-6.jpg"],
+  photos: { groom: "img/anh-2.jpg", bride: "img/anh-1.jpg", cover: "img/bia-ngang.jpg", coverMobile: "img/bia-doc.jpg", hero: "img/anh-7.jpg", band: "img/anh-4.jpg" },
+  album: ["img/anh-1.jpg", "img/anh-7.jpg", "img/anh-2.jpg", "img/anh-8.jpg", "img/anh-4.jpg", "img/anh-3.jpg"],
   music: "music/a-thousand-years-piano.mp3",
   gift: [
     { label: "Chú Rể", bank: "Tên ngân hàng", account: "3330109211002", holder: "NGUYEN HOAI NAM DUY", qr: "img/qr-chu-re.jpg" },

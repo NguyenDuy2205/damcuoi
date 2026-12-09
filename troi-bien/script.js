@@ -294,10 +294,9 @@
     $('#gbMsg').value = ''; renderWishes(); $('#wishes').scrollTop = 0;
   });
 
-  /* ---------- Địa điểm, dress code, lịch trình ---------- */
+  /* ---------- Địa điểm, lịch trình ---------- */
   $('#mapFrame').src = W.party.mapEmbed || '';
   $('#mapLink').href = W.party.mapLink || '#';
-  (W.dressCode || []).forEach(c => { const s = document.createElement('span'); s.style.background = c; s.title = c; $('#dress').append(s); });
   const tl = $('#timeline');
   (W.schedule || []).forEach((it, i) => {
     const li = document.createElement('li'); li.style.transitionDelay = (i * .12) + 's';

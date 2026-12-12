@@ -1,4 +1,4 @@
-# Tự deploy thư mục troi-bien lên GitHub Pages mỗi lần push lên main
+# Mỗi lần push lên main: chạy build.sh (nhà gái ở /, nhà trai ở /nha-trai/) rồi deploy lên GitHub Pages
 name: Deploy thiệp lên GitHub Pages
 
 on:
@@ -24,8 +24,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - run: bash build.sh
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: troi-bien
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v4

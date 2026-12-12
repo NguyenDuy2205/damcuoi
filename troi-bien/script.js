@@ -66,7 +66,7 @@
   };
   dateBlock($('#cerDate'), cer); dateBlock($('#partyDate'), party);
   $('#cerTime').textContent = cer.hhmm ? `Vào lúc ${cer.hhmm} | ${cer.thu}` : cer.thu;
-  $('#partyTime').textContent = `${W.party.start} | ${thu}`;
+  $('#partyTime').textContent = `${(W.party.datetime && party.hhmm) || W.party.start} | ${thu}`;
   const paren = t => t ? `(${t})` : '';
   $('#cerLunar').textContent = paren(W.ceremony.lunar);
   $('#partyLunar').textContent = paren(W.party.datetime ? W.party.lunar : W.ceremony.lunar);

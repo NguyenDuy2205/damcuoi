@@ -324,6 +324,7 @@
   });
   if (gifts.length < 2) tabs.hidden = true;
   if (gifts.length) showGift(0);
+  else $('#giftBtn').closest('section').hidden = true; // không có tài khoản thì ẩn mục Hộp quà mừng
   $('#giftBtn').addEventListener('click', () => openModal($('#giftModal')));
   $('#giftCopy').addEventListener('click', async () => {
     try { await navigator.clipboard.writeText($('#giftAcc').textContent); $('#giftCopy').textContent = 'Đã chép'; }

@@ -12,6 +12,9 @@ Object.assign(window.WEDDING.party, {
   mapLink: "https://www.google.com/maps/dir/?api=1&destination=15.4387422,108.6509165"
 });
 
+// Thiệp nhà trai không có mục Hộp quà mừng
+window.WEDDING.gift = [];
+
 window.WEDDING.schedule = [
   { time: "15:30", title: "Đón khách" },
   { time: "16:30", title: "Phần lễ & khai tiệc" },
